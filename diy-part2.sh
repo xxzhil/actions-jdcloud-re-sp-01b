@@ -12,7 +12,7 @@
 
 # golang 1.24.x
 rm -rfv feeds/packages/lang/golang
-git clone https://github.com/sbwml/packages_lang_golang -b 24.x feeds/packages/lang/golang
+git clone https://github.com/sbwml/packages_lang_golang -b 26.x feeds/packages/lang/golang
 
 # Replace luci-theme-argon
 rm -rf feeds/luci/themes/luci-theme-argon
