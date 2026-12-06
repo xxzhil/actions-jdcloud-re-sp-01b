@@ -1,0 +1,4 @@
+#!/bin/sh
+# 光猫凭据提取工具快捷入口
+# 用法: ung220z -i 192.168.1.1 -u user -p '贴纸密码'
+exec python3 /root/ung220z-tool/ung220z.py "$@"
